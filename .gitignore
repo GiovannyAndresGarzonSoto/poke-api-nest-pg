@@ -1,0 +1,32 @@
+# compiled output
+dist
+build
+
+# dependencies
+node_modules
+
+# env
+.env
+
+# logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# misc
+coverage
+.nyc_output
